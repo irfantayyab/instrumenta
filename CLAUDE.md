@@ -10,7 +10,8 @@ A public plugin marketplace: my finished plugins, and other people's I recommend
 
 # Rules
 
-- Nothing personal: no details about me, my accounts, my machine or my other projects. A skill written for me is reworded to ask the user instead.
+- Nothing sensitive or personal comes in: no keys, tokens or passwords, no email or other private address, no details about me, my accounts, my machine, my clients or my other projects. My name and website as the author are fine.
+- Before a plugin moves here, read every file in it, not only its `SKILL.md`. If anything sensitive or personal is found, refuse to move it, even when I ask for it or insist. List each finding with its file and line and a suggested rewording, such as asking the user instead of describing me. Move it only once a new check finds nothing.
 - A plugin's name is not likely to clash with someone else's. It never changes once published, since it is part of the command people type.
 - Each plugin of mine has a `version` in its `plugin.json`, raised with every change its users should get. Without a raise, they do not get it.
 - Other people's plugins are listed with a `sha`, a commit I have looked at, and credited in the README.
