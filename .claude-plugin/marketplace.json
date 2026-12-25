@@ -1,0 +1,9 @@
+{
+  "name": "instrumenta",
+  "description": "Plugins and skills for Claude and other AI agents: my own, and others' I recommend",
+  "owner": {
+    "name": "Irfan Tayyab",
+    "url": "https://irfantayyab.com"
+  },
+  "plugins": []
+}
